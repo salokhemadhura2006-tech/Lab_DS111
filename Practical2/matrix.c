@@ -28,35 +28,38 @@ int main()
 
         for(int k = 0; k < 3; k++)
         {
-            mul[i][j] = mul[i][j] + a[i][k] * b[k][j];
+            mul[i][j] =  mul[i][j]+ a[i][k] * b[k][j];
         }
 
         }
     }
     printf("\n Addition of Matrix:");
+    printf("\n");
     for(i=0;i<3;i++)
     {
         for(j=0;j<3;j++)
         {
-            printf("\n\t%d",sum[i][j]);
+            printf("\t%d",sum[i][j]);
         }
         printf("\n");
     }
     printf("\n Subtraction of Matrix:");
+    printf("\n");
     for(i=0;i<3;i++)
     {
         for(j=0;j<3;j++)
         {
-            printf("\n\t %d",sub[i][j]);
+            printf("\t %d",sub[i][j]);
         }
         printf("\n");
     }
     printf("\n Multiplication of Matrix:");
+    printf("\n");
     for(i=0;i<3;i++)
     {
         for(j=0;j<3;j++)
         {
-            printf("\n\t %d",mul[i][j]);
+            printf("\t %d",mul[i][j]);
         }
         printf("\n");
     }
