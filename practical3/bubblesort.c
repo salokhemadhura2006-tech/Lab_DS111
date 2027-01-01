@@ -33,5 +33,17 @@ int main()
  Enter number of elements:5
 
  Enter array elements:25 15 10 20 30
+ 
+ Pass 1:
+  Sorted Array:   15      10      20      25      30
+ Pass 2:
+   Sorted Array:   10      15      20      25      30
 
+ Pass 3:
+   Sorted Array:   10      15      20      25      30
+
+ Pass 4:
+   Sorted Array:   10      15      20      25      30
+
+ Pass 5:
  Sorted Array:   10      15      20      25      30 */
