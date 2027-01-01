@@ -28,3 +28,10 @@ int main()
     }
     return 0;
 }
+
+/*Output:
+ Enter number of elements:5
+
+ Enter array elements:25 15 10 20 30
+
+ Sorted Array:   10      15      20      25      30 */
